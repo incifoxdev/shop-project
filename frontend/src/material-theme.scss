@@ -2,43 +2,30 @@
 
 html {
   height: 100%;
-
-  @include mat.theme(
-    (
-      color: (
-        primary: mat.$azure-palette,
-        tertiary: mat.$blue-palette,
-      ),
-      typography: Roboto,
-      density: 0,
-    )
-  );
-
   color-scheme: light;
+
+  @include mat.theme((
+    color: (
+      primary: mat.$azure-palette,
+      tertiary: mat.$blue-palette,
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
 }
 
 html[data-theme='dark'] {
   color-scheme: dark;
 
-  --mat-sys-surface: #1c1c1e;
-  --mat-sys-on-surface: #ffffff;
-  --mat-sys-surface-container: #2c2c2e;
-  --mat-sys-surface-container-high: #3a3a3c;
-  --mat-sys-surface-container-highest: #48484a;
-  --mat-sys-surface-variant: #2c2c2e;
-  --mat-sys-on-surface-variant: #98989d;
-  --mat-sys-outline: #3a3a3c;
-  --mat-sys-outline-variant: #3a3a3c;
-  --mat-sys-background: #1c1c1e;
-  --mat-sys-on-background: #ffffff;
-  --mat-sys-primary: #0a84ff;
-  --mat-sys-on-primary: #ffffff;
-  --mat-sys-primary-container: #003a7a;
-  --mat-sys-on-primary-container: #d1e4ff;
-  --mat-sys-secondary: #98989d;
-  --mat-sys-on-secondary: #1c1c1e;
-  --mat-sys-secondary-container: #3a3a3c;
-  --mat-sys-on-secondary-container: #ffffff;
+  @include mat.theme((
+    color: (
+      primary: mat.$azure-palette,
+      tertiary: mat.$blue-palette,
+      theme-type: dark,
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
 }
 
 body {
