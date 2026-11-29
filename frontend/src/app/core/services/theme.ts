@@ -23,11 +23,10 @@ export class ThemeService {
   }
 
   private applyTheme(dark: boolean): void {
-    const html = document.documentElement;
     if (dark) {
-      html.setAttribute('data-theme', 'dark');
+      document.body.classList.add('dark-mode');
     } else {
-      html.removeAttribute('data-theme');
+      document.body.classList.remove('dark-mode');
     }
   }
 }

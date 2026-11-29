@@ -14,20 +14,6 @@ html {
   ));
 }
 
-html[data-theme='dark'] {
-  color-scheme: dark;
-
-  @include mat.theme((
-    color: (
-      primary: mat.$azure-palette,
-      tertiary: mat.$blue-palette,
-      theme-type: dark,
-    ),
-    typography: Roboto,
-    density: 0,
-  ));
-}
-
 body {
   background-color: var(--mat-sys-surface);
   color: var(--mat-sys-on-surface);
@@ -35,4 +21,8 @@ body {
   margin: 0;
   height: 100%;
   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  color-scheme: dark;
 }
