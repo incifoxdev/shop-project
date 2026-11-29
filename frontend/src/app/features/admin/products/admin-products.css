@@ -237,3 +237,10 @@ th.actions-header {
   text-align: right;
   padding-right: 16px;
 }
+
+/* Eliminar borde vertical entre columnas */
+td.mat-mdc-cell,
+th.mat-mdc-header-cell {
+  border-right: none !important;
+  border-left: none !important;
+}
