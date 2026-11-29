@@ -23,12 +23,7 @@ export class ThemeService {
   }
 
   private applyTheme(dark: boolean): void {
-    const body = document.body;
-    body.style.colorScheme = dark ? 'dark' : 'light';
-    if (dark) {
-      body.classList.add('dark-theme');
-    } else {
-      body.classList.remove('dark-theme');
-    }
+    document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+    document.body.style.colorScheme = dark ? 'dark' : 'light';
   }
 }
