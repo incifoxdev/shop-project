@@ -14,6 +14,10 @@ html {
   ));
 }
 
+html.dark-mode {
+  color-scheme: dark;
+}
+
 body {
   background-color: var(--mat-sys-surface);
   color: var(--mat-sys-on-surface);
@@ -21,8 +25,4 @@ body {
   margin: 0;
   height: 100%;
   transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-body.dark-mode {
-  color-scheme: dark;
 }
