@@ -34,3 +34,8 @@
 .user {
   margin-right: 16px;
 }
+.navbar {
+  background-color: var(--mat-sys-surface-container) !important;
+  color: var(--mat-sys-on-surface) !important;
+  border-bottom: 1px solid var(--mat-sys-outline-variant);
+}
