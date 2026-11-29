@@ -222,3 +222,18 @@ mat-paginator {
   .search-field { width: 100%; }
   .product-count { align-self: flex-start; }
 }
+
+/* Fix borde columna acciones */
+td.actions-cell {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+  border-left: none !important;
+  padding-right: 8px;
+}
+
+th.actions-header {
+  text-align: right;
+  padding-right: 16px;
+}
