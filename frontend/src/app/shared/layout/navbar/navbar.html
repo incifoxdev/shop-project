@@ -10,17 +10,22 @@
     @if (name) {
       <strong>{{ name }}</strong>
     }
-
-   
   </span>
+
+  <button
+    mat-icon-button
+    type="button"
+    [matTooltip]="themeService.isDark() ? 'Modo claro' : 'Modo oscuro'"
+    (click)="themeService.toggle()"
+  >
+    <mat-icon>{{ themeService.isDark() ? 'light_mode' : 'dark_mode' }}</mat-icon>
+  </button>
 
   <button
     mat-button
     type="button"
     (click)="logout()">
-
     Cerrar sesión
-
   </button>
 
 </mat-toolbar>
