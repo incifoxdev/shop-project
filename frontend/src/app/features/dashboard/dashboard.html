@@ -4,10 +4,18 @@
 
     <div>
       <h1>Dashboard administrativo</h1>
+      <p>Bienvenido, {{ email }}</p>
+    </div>
 
-      <p>
-        Bienvenido, {{ email }}
-      </p>
+    <div class="dashboard-actions">
+      <button mat-stroked-button type="button" (click)="exportPDF()">
+        <mat-icon>picture_as_pdf</mat-icon>
+        Exportar PDF
+      </button>
+      <button mat-stroked-button type="button" (click)="exportExcel()">
+        <mat-icon>table_view</mat-icon>
+        Exportar Excel
+      </button>
     </div>
 
   </div>
