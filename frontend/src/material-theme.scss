@@ -2,7 +2,6 @@
 
 html {
   height: 100%;
-  color-scheme: light;
 
   @include mat.theme(
     (
@@ -14,6 +13,12 @@ html {
       density: 0,
     )
   );
+
+  color-scheme: light;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
 }
 
 body {
