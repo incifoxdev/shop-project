@@ -92,13 +92,13 @@ public class SecurityConfig {
         .requestMatchers("/users/**")
         .hasRole("ADMIN")
 
-        // Consultar productos
+           // Consultar productos
         .requestMatchers(
                 HttpMethod.GET,
                 "/products",
                 "/products/**"
         )
-        .authenticated()
+        .permitAll()
 
         // Administrar productos
         .requestMatchers(
