@@ -1,5 +1,4 @@
-import { Injectable } from '@angular/core';
-import { signal } from '@angular/core';
+import { Injectable, signal } from '@angular/core';
 
 @Injectable({
   providedIn: 'root'
@@ -24,6 +23,12 @@ export class ThemeService {
   }
 
   private applyTheme(dark: boolean): void {
-    document.body.style.colorScheme = dark ? 'dark' : 'light';
+    const body = document.body;
+    body.style.colorScheme = dark ? 'dark' : 'light';
+    if (dark) {
+      body.classList.add('dark-theme');
+    } else {
+      body.classList.remove('dark-theme');
+    }
   }
 }
